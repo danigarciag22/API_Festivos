@@ -5,12 +5,14 @@ import com.api.festivos.service.PaisService;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.bind.annotation.CrossOrigin;
 
 import java.net.URI;
 import java.util.List;
 
 @RestController
 @RequestMapping("/api/paises")
+@CrossOrigin(origins = {"http://localhost:4200"})
 public class PaisController {
     private final PaisService service;
 

@@ -1,0 +1,28 @@
+/* Angular Material theme (light) */
+@use '@angular/material' as mat;
+
+@include mat.core();
+
+$theme: mat.define-theme(
+	(
+		color: (
+			theme-type: light,
+		),
+		typography: (
+			brand-family: 'Inter, Roboto, Arial, sans-serif',
+		),
+	)
+);
+
+/* Apply all component themes */
+@include mat.all-component-themes($theme);
+
+/* Global overrides */
+html, body {
+	height: 100%;
+}
+body {
+	margin: 0;
+	font-family: Inter, Roboto, Arial, sans-serif;
+	background: #fafafa;
+}
